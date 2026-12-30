@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CSIT Hub — a student-built learning resource hub for BSc CSIT students.">
+  <title>CSIT Hub | Learn, Build, Share</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="CSIT Hub home"><span class="brand-mark">C</span> CSIT Hub</a>
+    <nav aria-label="Main navigation">
+      <a href="#resources">Resources</a>
+      <a href="#about">About</a>
+      <a href="#contribute">Contribute</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A community learning project</p>
+      <h1>Learn together.<br><span>Build something useful.</span></h1>
+      <p class="hero-copy">A growing collection of beginner-friendly notes, practicals, and project ideas for BSc CSIT students.</p>
+      <a class="primary-button" href="#resources">Explore resources <span aria-hidden="true">→</span></a>
+      <div class="hero-note"><span class="status-dot"></span> Open-source • Student-built • Community-powered</div>
+    </section>
+
+    <section class="section" id="resources">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Explore and learn</p>
+          <h2>Study resources</h2>
+        </div>
+        <p class="muted">Choose a subject or search for a topic.</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search resources..." aria-label="Search resources">
+        </label>
+        <label class="filter-label" for="semesterFilter">Semester</label>
+        <select id="semesterFilter">
+          <option value="all">All semesters</option>
+          <option value="1">Semester 1</option>
+          <option value="2">Semester 2</option>
+          <option value="3">Semester 3</option>
+          <option value="4">Semester 4</option>
+        </select>
+      </div>
+
+      <div class="resource-grid" id="resourceGrid" aria-live="polite">
+        <article class="resource-card" data-semester="1" data-search="computer fundamentals introduction computer">
+          <div class="card-top"><span class="subject-icon blue">01</span><span class="tag">Semester 1</span></div>
+          <h3>Introduction to Computer</h3>
+          <p>Core concepts, computer generations, hardware, and software.</p>
+          <span class="card-foot">Computer fundamentals <span>↗</span></span>
+        </article>
+        <article class="resource-card" data-semester="1" data-search="c programming basics loops arrays functions">
+          <div class="card-top"><span class="subject-icon violet">&lt;/&gt;</span><span class="tag">Semester 1</span></div>
+          <h3>C Programming</h3>
+          <p>Start with variables, conditions, loops, arrays, and functions.</p>
+          <span class="card-foot">Programming <span>↗</span></span>
+        </article>
+        <article class="resource-card" data-semester="2" data-search="discrete structure mathematics logic graph">
+          <div class="card-top"><span class="subject-icon orange">∑</span><span class="tag">Semester 2</span></div>
+          <h3>Discrete Structure</h3>
+          <p>Logic, sets, relations, recurrence, and graph theory.</p>
+          <span class="card-foot">Mathematics <span>↗</span></span>
+        </article>
+        <article class="resource-card" data-semester="2" data-search="object oriented programming c++ classes inheritance">
+          <div class="card-top"><span class="subject-icon green">{ }</span><span class="tag">Semester 2</span></div>
+          <h3>Object-Oriented Programming</h3>
+          <p>Learn classes, objects, inheritance, and polymorphism.</p>
+          <span class="card-foot">Programming <span>↗</span></span>
+        </article>
+        <article class="resource-card" data-semester="3" data-search="data structures algorithms stack queue linked list">
+          <div class="card-top"><span class="subject-icon pink">03</span><span class="tag">Semester 3</span></div>
+          <h3>Data Structures</h3>
+          <p>Explore arrays, linked lists, stacks, queues, and trees.</p>
+          <span class="card-foot">Computer science <span>↗</span></span>
+        </article>
+        <article class="resource-card" data-semester="4" data-search="database management system sql database">
+          <div class="card-top"><span class="subject-icon cyan">DB</span><span class="tag">Semester 4</span></div>
+          <h3>Database Management</h3>
+          <p>Understand database concepts, relational models, and SQL.</p>
+          <span class="card-foot">Database <span>↗</span></span>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No matching resources. Try another search or semester.</p>
+      <p class="small-note">The cards above are starter topics. Add verified notes and links as the project grows.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div>
+        <p class="eyebrow">Why CSIT Hub?</p>
+        <h2>Good learning resources should be easier to find.</h2>
+      </div>
+      <p>CSIT Hub is a student-led open-source project. Its goal is to organize useful learning materials and make it easier for students to share what they learn. Contributions should be accurate, respectful of copyright, and useful to the community.</p>
+    </section>
+
+    <section class="contribute" id="contribute">
+      <div>
+        <p class="eyebrow">Make it better</p>
+        <h2>Have something useful to share?</h2>
+        <p>Add a clear explanation, fix a typo, suggest a topic, or help improve the website.</p>
+      </div>
+      <a class="secondary-button" href="https://github.com/" target="_blank" rel="noopener noreferrer">Visit GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">C</span> CSIT Hub</a>
+    <p>Built for learning. Improved by the community.</p>
+    <p class="copyright">© <span id="year"></span> CSIT Hub • Open source under the MIT License</p>
+  </footer>
+</body>
+</html>
